@@ -1,0 +1,3 @@
+# Windows 批处理必须是 GBK + CRLF，禁止 git 做行尾或编码转换
+*.bat binary
+*.cmd binary

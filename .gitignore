@@ -1,0 +1,13 @@
+# 运行时产物
+__pycache__/
+*.py[cod]
+*.log
+
+# 本地备份（由工具在首次运行时生成，不应入库）
+*.orig-backup
+
+# 编辑器 / 系统
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
